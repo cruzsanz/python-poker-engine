@@ -1,0 +1,6 @@
+treys
+typer
+rich
+duckdb
+pandas
+pytest

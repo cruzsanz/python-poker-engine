@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Databases
+*.duckdb
+*.wal
+
+# Environment variables
+.env
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
